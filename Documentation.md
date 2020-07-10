@@ -4,7 +4,7 @@
 
 ## What is a WissKI Distillery and a WissKI Cloud
 
-The  **WissKI Distillery** is a set of scripts, tools, and applications that allows to operate a **WissKI cloud** of distinct but jointly managed WissKI instances, hosted on a dedicated hardware pool. 
+The  **WissKI Distillery** is a set of scripts, tools, and applications that allows to operate a **WissKI cloud** of distinct but jointly managed WissKI instances, hosted on a dedicated hardware pool. Like the WissKI system, the WissKI Distillery is open source and free to use. 
 
 ## Why do we need a WissKI Distillery 
 
@@ -16,4 +16,4 @@ In a WissKI cloud, repeating tasksinstallation, update, and management of WissKI
 
 ## An example: The FAU WissKI Cloud
 
-
+[FAU Erlangen-Nürnberg](https://fau.de) operates a WissKI cloud. It serves as the reference deployment and drives the development for the WissKI Distillery. 
