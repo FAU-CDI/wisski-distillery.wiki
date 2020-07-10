@@ -1,8 +1,18 @@
 # WissKI Distillery -- User-Level Documentation 
 
-## What is a WissKI Distillery 
+[WissKI](https://Wiss-KI.eu) is a Virtual Research Environment (VRE) for managing scholarly data and documenting our cultural heritage. A **WissKI distillery** makes WissKIs.
+
+## What is a WissKI Distillery and a WissKI Cloud
+
+The  **WissKI Distillery** is a set of scripts, tools, and applications that allows to operate a **WissKI cloud** of distinct but jointly managed WissKI instances, hosted on a dedicated hardware pool. 
 
 ## Why do we need a WissKI Distillery 
+
+WissKI is a complex system, it is based on multiple complex subsystems that are constantly being upgraded, supplied with security fixes, ... 
+Moreover, for collaborative projects WissKI must be hosted on a potent web server. 
+Finally, installing a WissKI instance can be a daunting task, especially for persons without system administration experience and keeping it up-to-date (and thus safe from hacker attacks) involves a non-trivial time involvement. 
+
+In a WissKI cloud, repeating tasksinstallation, update, and management of WissKI instances can be centrally handled and automated, server resources can be shared. This makes it attractive for organizations which run multiple WissKI instances (e.g. Universities or Museums) to centralize them in a WissKI cloud and thus lower the entry border for projects, relieve researchers and curator from sysadmin work, generally enhance the technical quality of the WissKI instances, and ensure archiving of the research data produced in the projects.   
 
 ## An example: The FAU WissKI Cloud
 
