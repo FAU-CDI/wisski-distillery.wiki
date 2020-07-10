@@ -1,3 +1,8 @@
-# Documentation home
+# The WissKI Distillery
 
-This documentation is for notes on how to run the WissKI distillery.  User-related information on how to request an instance, see ***TODO***.
+[WissKI](https://Wiss-KI.eu) is a Virtual Research Environment (VRE) for managing scholarly data and cultural heritage. A **WissKI distillery** makes WissKIs.
+
+The  **WissKI Distillery** is a set of scripts, tools, and applications that allows to operate a **WissKI cloud** of distinct but jointly managed WissKI instances. This wiki documents the [WissKI Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery) system and the 
+
+* [WissKI Distillery Documentation](Documentation)
+* The [FAU WissKI Cloud](FauWissKIcloud) (reference installation) 
