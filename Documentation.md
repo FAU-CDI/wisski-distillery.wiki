@@ -16,4 +16,4 @@ In a WissKI cloud, repeating tasksinstallation, update, and management of WissKI
 
 ## An example: The FAU WissKI Cloud
 
-[FAU Erlangen-Nürnberg](https://fau.de) operates a WissKI cloud. It serves as the reference deployment and drives the development for the WissKI Distillery. 
+[FAU Erlangen-Nürnberg](https://fau.de) operates a WissKI cloud at https://wisski.agfd.fau.de. That serves as the reference deployment and drives the development for the WissKI Distillery. 
