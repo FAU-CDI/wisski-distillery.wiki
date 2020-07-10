@@ -13,6 +13,14 @@ Dieser Service wird organisiert von der *AG Forschungsdaten und Forschungsinform
 
 ## Stand der FAU WissKI Cloud 
 
-Eine vorläufige Version der FAU WissKI Cloud ist operational unter https://wisski.agfd.fau.de. Es laufen erste Test-WissKIs, aber wichtige Funktionalitäten wie GDPR-compliance fehlen noch, und uptime kann noch nicht garantiert werden. 
+Eine vorläufige (alpha) Version der FAU WissKI Cloud läuft im Testbetrieb unter https://wisski.agfd.fau.de. Es laufen erste Test-WissKIs, aber wichtige Funktionalitäten wie GDPR-compliance fehlen noch, uptime kann noch nicht garantiert werden, aber Datenverlust ist schon ausgeschlossen. 
+
+Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivierung, etc. kommen später. 
+
+## Zeitplan
+* FAU WissKI Cloud Beta zum 1. August 2020. [Milestone](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/1)
+* FAU WissKI Cloud 1.0 zum 1. Oktober 2020
 
 ## Wie komme ich zu einer WissKI Instanz?
+
+In der Beta-Phase (bis zum 1. Oktober 2020) können nur Test-Instanzen angenommen werden. Wenn Sie die AGFD davon überreden können 
