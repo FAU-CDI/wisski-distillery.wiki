@@ -11,6 +11,8 @@ Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt 
 
 Dieser Service wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
 
-## Stand der WissKI Cloud 
+## Stand der FAU WissKI Cloud 
 
 Eine vorläufige Version der FAU WissKI Cloud ist operational unter https://wisski.agfd.fau.de. Es laufen erste Test-WissKIs, aber wichtige Funktionalitäten wie GDPR-compliance fehlen noch, und uptime kann noch nicht garantiert werden. 
+
+## Wie komme ich zu einer WissKI Instanz?
