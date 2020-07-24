@@ -30,6 +30,8 @@ Die Pflichten der FAUWisskiCloud Nutzer richten sich nach ihren Berechtigungen i
 
 ## 3. Allgeneine Bedingungen zur WissKI Beratung
 
+Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nutzung zur Forschung erhöhen. 
+
 #### 3.1. Die AGFD berät WissKI-Admins bei der 
 * Konfiguration des Systems und der Auswahl der optionalen Module,
 * Modellierung der Daten in CIDOC CRM
