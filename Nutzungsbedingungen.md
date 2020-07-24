@@ -17,7 +17,7 @@ In den Services der AGFD unterscheiden wir zwischen der
 
 Die Pflichten der FAUWisskiCloud Nutzer richten sich nach ihren Berechtigungen im System. Wir unterscheiden Nutzer, WissKI-Admins (diese haben die Administratorenrolle in WissKI), und Shell-Admins (diese haben zusätzlich Zugriff auf die root shell der darunterliegenden Maschine).  
 
-#### 2.1. Alle Nutzer Nutzer einer WissKI-Instanz verpflichten sich: 
+#### 2.1. Alle Nutzer einer WissKI-Instanz verpflichten sich: 
 * die WissKI-Instanz lediglich zu Forschungszwecken zu nutzen,
 * die Copyright- und Datenschutzbestimmungen bezüglich der Veröffentlichung der Inhalte im WissKI zu beachten. 
 
