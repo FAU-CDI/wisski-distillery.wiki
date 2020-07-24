@@ -1,5 +1,7 @@
 # Die FAU WissKI Cloud
 
+[WissKI](https://Wiss-KI.eu) ist eine virtuelle Forschungsumgebung (VRE) die ein objektzentriertes digitalisierung des kulturellen Erbes unterstützt. 
+
 ## Allgemeines
 
 Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt allen Forschenden der FAU auf Antrag Instanzen des [WissKI Systems](http://wiss-ki.eu) zur Verfügung und berät sie bei der Einrichgung und Betrieb der Instanz. 
@@ -9,7 +11,7 @@ Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt 
 * Nach Beendigung des Projekts werden die WissKI-Instanzen entweder archiviert, öffentlich zugänglich erhalten, oder den Nutzern als virtual machine ausgehändigt.
 * Alle existierenden WissKIs im FAU-Umfeld sollen auf die FAU WissKI Cloud migriert werden.
 
-Dieser Service wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
+Dieser Service ([Nutzungsbedingungen] wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
 
 ## Stand der FAU WissKI Cloud 
 
