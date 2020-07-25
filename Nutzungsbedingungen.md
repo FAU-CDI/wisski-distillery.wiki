@@ -22,7 +22,8 @@ Die Pflichten der FAUWisskiCloud Nutzer richten sich nach ihren Berechtigungen i
 * die Copyright- und Datenschutzbestimmungen bezüglich der Veröffentlichung der Inhalte im WissKI zu beachten. 
 
 #### 2.2. Die WissKI-Admins verpflichten sich zusätzlich
-* die  WissKI-Instanz mit einem Impressum sowie den vorgeschriebenen GDPR-Erklärungen zu versehen und diese auf den Laufenden Stand zu halten.
+* die  WissKI-Instanz mit einem Impressum sowie den vorgeschriebenen GDPR-Erklärungen zu versehen und diese auf den laufenden Stand zu halten.
+* (bei öffentlichen WissKI Instanzen) eine "about page" über das Projekt zu erstellen, das das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten.   
 
 #### 2.3. Die Shell-Admins verpflichten sich zusätzlich 
 * nicht zu versuchen, die vergebenen Berechtigungen nicht zu eskalieren oder der vorgesehenen sandbox zu entkommen. 
