@@ -38,9 +38,10 @@ Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nu
 * Modellierung der Daten in CIDOC CRM
 * Planung der Erfassungsmasken, der Linkblocks, und der Nutzung des Pathbuilders.  
 
-#### 3.2. Die AGFD berät Antragsteller bei der 
-* Abschätzung der Aufwände der Modellierung, Datenerfassung, Datentransformation und Datenpflege, sowie der dazu benötigten Fähigkeiten 
-* Rekrutierung von Hilfskräften mit WissKI-Erfahrung 
+#### 3.2. Die AGFD berät Antragsteller und Projektverantwortliche bei der 
+* Erstellung von Datenmanagement-Plänen für den Antrag, 
+* Abschätzung der Aufwände der Modellierung, Datenerfassung, Datentransformation und Datenpflege, sowie der dazu benötigten Fähigkeiten der Mitarbeiter, 
+* Rekrutierung von Hilfskräften und Mitarbeitern mit WissKI-Erfahrung. 
 
 #### 3.3. In der **Grundversorgung** übernimmt die AGFD keinerlei 
 * Datenerfassung, 
