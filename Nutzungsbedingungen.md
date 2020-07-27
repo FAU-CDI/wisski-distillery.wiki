@@ -1,4 +1,4 @@
-# Prinzipien zur Nutzung der FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
+# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
 
 Die [AGFD](http://agfd.fau.de) stellt allen Forschenden der FAU auf Antrag Instanzen des [WissKI Systems](http://wiss-ki.eu) zur Verfügung und berät sie bei der Einrichtung und Betrieb der Instanz. Dieses Dokument diskutiert die Prinzipien; es ist kein rechtlich bindender Vertrag, sondern eine gemeinsame Absichtsbekundung. 
 
