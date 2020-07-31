@@ -6,7 +6,7 @@
 
 Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt allen Forschenden der FAU auf Antrag Instanzen des [WissKI Systems](http://wiss-ki.eu) zur Verfügung und berät sie bei der Einrichtung und Betrieb der Instanz. Alle existierenden WissKIs im FAU-Umfeld sollen auf die FAU WissKI Cloud migriert werden.
 
-Dieser Service ([Nutzungsbedingungen](Nutzungsbedingungen)) wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
+Dieser Service ([Nutzungsprinzipien](Prinzipien)) wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
 
 ## Stand der FAU WissKI Cloud 
 
