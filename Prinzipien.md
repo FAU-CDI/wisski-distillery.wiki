@@ -10,8 +10,8 @@ In den Services der AGFD unterscheiden wir zwischen der
 
 ## 1. Allgemeine Bedingungen für die FAUWissKICloud Instanzen
 
-* Die WissKI-Instanzen sind in der **Grundversorgung** auf XXX GB im Filesystem, XXX GB in der Datenban, XXX GB im Triplestore begrenzt. 
-* Die WissKI-Instanzen werden regelmäßig zentral aktualisiert um Sicherheitsproblemen vorzubeugen,
+* Die WissKI-Instanzen sind in der **Grundversorgung** auf XXX GB im Filesystem, XXX GB in der Datenbank, XXX GB im Triplestore begrenzt. 
+* Die WissKI-Instanzen werden regelmäßig zentral aktualisiert, um Sicherheitsproblemen vorzubeugen,
 * Die Daten der Instanzen unterliegen dem FAU Backup, auf Antrag kann die WissKI Instanz aus den Backup-Daten wiederhergestellt werden. 
 * Nach Beendigung des Projekts werden die WissKI-Instanzen entweder archiviert, öffentlich zugänglich erhalten, oder den Nutzern als virtual machine ausgehändigt.
 
@@ -29,10 +29,10 @@ Die Pflichten der FAUWisskiCloud Nutzer richten sich nach ihren Berechtigungen i
 * (bei öffentlichen WissKI Instanzen) eine "about page" über das Projekt zu erstellen, das das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten.   
 
 #### 2.3. Die Shell-Admins verpflichten sich zusätzlich 
-* nicht zu versuchen, die vergebenen Berechtigungen nicht zu eskalieren oder der vorgesehenen sandbox zu entkommen. 
+* nicht zu versuchen, die vergebenen Berechtigungen zu eskalieren oder der vorgesehenen sandbox zu entkommen. 
 * alle Sicherheitslücken unverzüglich den Systemadminstratoren der FAUWissKICloud zu melden,
 
-## 3. Allgeneine Bedingungen zur WissKI Beratung
+## 3. Allgemeine Bedingungen zur WissKI Beratung
 
 Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nutzung zur Forschung erhöhen. 
 
@@ -49,4 +49,5 @@ Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nu
 #### 3.3. In der **Grundversorgung** übernimmt die AGFD keinerlei 
 * Datenerfassung, 
 * Import/Export Dienste,
-* Entwicklungsdienste von Anwendungsontologien. 
+* Entwicklungsdienste von Anwendungsontologien.
+> Ich würde vielleicht noch Anpassungen des Designs, Visualisierungen etc. aufführen
