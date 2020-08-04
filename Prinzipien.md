@@ -48,4 +48,5 @@ Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nu
 #### 3.3. In der **Grundversorgung** übernimmt die AGFD keinerlei 
 * Datenerfassung, 
 * Import/Export Dienste,
-* Entwicklungsdienste von Anwendungsontologien.
+* Entwicklungsdienste von Anwendungsontologien,
+* Anpassungen des Designs und Visualisierungen.
