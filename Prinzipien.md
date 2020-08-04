@@ -25,7 +25,6 @@ Die Pflichten der FAUWisskiCloud Nutzer richten sich nach ihren Berechtigungen i
 
 #### 2.2. Die WissKI-Admins verpflichten sich zusätzlich
 * die  WissKI-Instanz mit einem Impressum sowie den vorgeschriebenen GDPR-Erklärungen zu versehen und diese auf den laufenden Stand zu halten.
-> However, I don't think the WissKI Admin should be held responsible for the content of either the imprint or the GDPR nor should the admin be the one responsible for their adherence, especially if it is a student. I also think that it should be determined in advance who is responsible (see [my comment in #17](https://gitlab.cs.fau.de/AGFD/wisski/-/issues/17))
 * (bei öffentlichen WissKI Instanzen) eine "about page" über das Projekt zu erstellen, das das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten.   
 
 #### 2.3. Die Shell-Admins verpflichten sich zusätzlich 
@@ -50,4 +49,3 @@ Die Beratung seitens der AGFD soll die Effizienz und Effektivität der WissKI-Nu
 * Datenerfassung, 
 * Import/Export Dienste,
 * Entwicklungsdienste von Anwendungsontologien.
-> Ich würde vielleicht noch Anpassungen des Designs, Visualisierungen etc. aufführen
