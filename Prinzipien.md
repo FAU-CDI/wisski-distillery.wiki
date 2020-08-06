@@ -1,4 +1,4 @@
-[Impressum_Datenschutz_Template_02.docx](uploads/96982c81bf978a3ab384db4ee2e552b7/Impressum_Datenschutz_Template_02.docx)[Impressum_Datenschutz_Template.docx](uploads/0d8dbb42fd2e934086979b6a7f0f1e53/Impressum_Datenschutz_Template.docx)# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
+# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
 
 > See also: Terms and Conditions. 
 
@@ -24,7 +24,7 @@ Die Pflichten der FAUWisskiCloud-Nutzer richten sich nach ihren Berechtigungen i
 * die Copyright- und Datenschutzbestimmungen bezüglich der Veröffentlichung der Inhalte im WissKI zu beachten. 
 
 #### 2.2. Die WissKI-Admins verpflichten sich zusätzlich
-* die  WissKI-Instanz mit einem Impressum sowie den vorgeschriebenen GDPR-Erklärungen zu versehen und diese auf den laufenden Stand zu halten.
+* die  WissKI-Instanz mit einem Impressum sowie den vorgeschriebenen GDPR-Erklärungen zu versehen und diese auf den laufenden Stand zu halten. Hier sind zwei Vorschläge:[Impressum/Datenschutz2(uploads/96982c81bf978a3ab384db4ee2e552b7/Impressum_Datenschutz_Template_02.docx)[Impressum/Datenschutz1](uploads/0d8dbb42fd2e934086979b6a7f0f1e53/Impressum_Datenschutz_Template.docx)
 * (bei öffentlichen WissKI Instanzen) eine "about page" über das Projekt zu erstellen, das das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten.
 Alle WissKI-Instanzen müssen mit einer "about page" versehen werden, die veröffentlicht ist. Auf der "about page" sollen folgende Angaben zu finden sein: Name des Projektes, kurze Projektbeschreibung, ggf. Laufzeit des Projektes, Projektverantworliche mit gültiger Email-Adresse, bei Dissertationen und Masterarbeiten der aktuell Betreuende des Vorhabens, Department der Universität. Diese Seite ist immer auf dem aktuellsten Stand zu halten.
 
