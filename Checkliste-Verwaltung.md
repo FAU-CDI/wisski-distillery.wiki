@@ -1,1 +1,1 @@
-blbla
+I do not have the rights to delete this page, can someone do this please, thanks and sorry
