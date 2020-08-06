@@ -1,4 +1,4 @@
-[Impressum_Datenschutz_Template.docx](uploads/0d8dbb42fd2e934086979b6a7f0f1e53/Impressum_Datenschutz_Template.docx)# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
+[Impressum_Datenschutz_Template_02.docx](uploads/96982c81bf978a3ab384db4ee2e552b7/Impressum_Datenschutz_Template_02.docx)[Impressum_Datenschutz_Template.docx](uploads/0d8dbb42fd2e934086979b6a7f0f1e53/Impressum_Datenschutz_Template.docx)# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
 
 > See also: Terms and Conditions. 
 
