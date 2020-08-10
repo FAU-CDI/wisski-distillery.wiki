@@ -1,4 +1,4 @@
-# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 27. Juli 2020)
+# Prinzipien zur Nutzung der [FAU WissKI Cloud](FauWissKIcloud) (Entwurf vom 10. August 2020)
 
 > See also: Terms and Conditions. 
 
@@ -10,12 +10,12 @@ In den Services der AGFD unterscheiden wir zwischen der
 
 ## 1. Allgemeine Bedingungen für die FAUWissKICloud Instanzen
 
-* Die WissKI-Instanzen sind in der **Grundversorgung** auf XXX GB im Filesystem, XXX GB in der Datenbank, XXX GB im Triplestore begrenzt. 
+* Die WissKI-Instanzen sind in der **Grundversorgung** in ihrer Speicherkapazität begrenzt und werden werden nur auf begrenzte Laufzeit vergeben (Auf Antrag sind Verlängerungen möglich). 
 * Die WissKI-Instanzen werden regelmäßig zentral aktualisiert, um Sicherheitsproblemen vorzubeugen,
 * Die Daten der Instanzen unterliegen dem FAU Backup, auf Antrag kann die WissKI-Instanz aus den Backup-Daten wiederhergestellt werden. 
-* Nach Beendigung des Projekts werden die WissKI-Instanzen entweder archiviert, öffentlich zugänglich erhalten, oder den Nutzern als virtual machine ausgehändigt.
+* Die Nachnutzung dier WissKI-Instanzen nach Beendigung der Laufzeit (z.B. Archivierung, öffentlicher Zugang) werden bereits bei Einrichtung in einem Daten-Testament geregelt. 
 
-## 2. Pflichten der WissKI-Nutzer
+# 2. Pflichten der WissKI-Nutzer
 
 Die Pflichten der FAUWisskiCloud-Nutzer richten sich nach ihren Berechtigungen im System. Wir unterscheiden Nutzer, WissKI-Admins (diese haben die Administratorenrolle in WissKI), und Shell-Admins (diese haben zusätzlich Zugriff auf die root shell der darunterliegenden Maschine).  
 
