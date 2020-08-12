@@ -1,18 +1,10 @@
 # Nutzungsbedingungen der FAU WissKI Cloud (Entwurf vom 27. Juli 2020)
 
-> This document is a legal contract. Michael opposed this in favor of principles
-> I am not sure about principles being enough; I don't think those are enforcable. 
+** Dieses Dokument ist ein Entwurf. Fürs erste gelten nur die [Prinzipen](./Prinzipien). **
 
 Die [AGFD](http://agfd.fau.de) stellt allen Forschenden der FAU auf Antrag Instanzen des [WissKI Systems](http://wiss-ki.eu) zur Verfügung und berät sie bei der Einrichtung und Betrieb der Instanz. Nutzung des WissKI Systems unterliegt den Bedingungen in diesem Dokument.
 
 Eine englische Übersetzung dieses Dokuments ist hier verfügbar. Die AGFD bemüht sich, die Übersetzung auf dem aktuellen Stand zu halten, allerdings kann dies nicht garantiert werden. Nur die deutsche Fassung ist Rechtsgültig.
-
-> Michael does not want a translation. 
-
-Upon request, the [AGFD](https://www.agfd.fau.de/) provides all FAU researchers with instances of the [WissKI system](http://wiss-ki.eu/) and provides them with advice about setting up and operating it. Use of the WissKI system is subject to the terms and conditions in this document.
-
-An English translation of this document is available here. AGFD attempts to keep it up-to-date, however it is ultimately maintained as a courtesy translation only. In case of conflict between the two versions, only the german version is legally binding.
-
 
 ## 1. Definitionen
     
@@ -129,9 +121,8 @@ Nutzer können in mehr als einer Kategorie gleichzeitig sein.
 
 ### § 3.2
 
-> Commercial usage to be determined by others
-
-Das System ist nur für Forschungszwecke zu nutzen. Eine kommerzielle Nutzung ist unter keinen Umständen gestattet.
+Das System ist nur für Forschungszwecke zu nutzen. 
+Eine kommerzielle Nutzung ist grundsätzlich nicht gestattet, kann aber von den jeweiligen WissKI Eigentümern gewärt werden. 
 
 ### § 3.3
     
@@ -151,11 +142,10 @@ Aktive Schwächung ist z.B. Wahl eines kurzen Passworts, passive Schwächung ist
 Wenn dem Nutzer bekannt wird das Dritte Zugang zu seinen Zugangsdaten erhalten haben, verpflichtet sich dieser sofort die AGFD darüber zu informieren, damit diese geändert werden können.
 
 ### § 3.6
-
-> This is intentionally formulated to allow for security research
     
 
-Nutzer verpflichten sich eventuelle Sicherheitslücken im System nicht auszunutzen, und keinen unautorisierten Zugang zu Ihnen normalerweise nicht zugänglichen privilegierten Teilen des Systems zu erhalten. Stattdessen sollten solche Sicherheitslücken sofort der AGFD gemeldet werden.
+Nutzer verpflichten sich eventuelle Sicherheitslücken im System nicht auszunutzen, und keinen unautorisierten Zugang zu Ihnen normalerweise nicht zugänglichen privilegierten Teilen des Systems zu erhalten. Stattdessen sollten solche Sicherheitslücken sofort der AGFD gemeldet werden. 
+White Hat Security Research ist damit explizit erlaubt. 
 
 ### § 3.7
     
@@ -165,7 +155,13 @@ WissKI Eigentümer verpflichten sich der AGFD aktuelle Kontaktdaten mitzuteilen 
 ### § 3.8
     
 
-WissKI Eigentümer verpflichten sich für jedes öffentlich zugängliche Project eine "about page" über das Projekt zu erstellen welche das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten.
+WissKI Eigentümer verpflichten sich für jedes öffentlich zugängliche Project eine "about page" über das Projekt zu erstellen welche das Projekt (Ziele, Resourcen, ...) darstellt und sie auf dem Laufenden zu halten. Diese sollten mindestens folgende Daten enhalten:
+- Name des Projektes
+- kurze Projektbeschreibung
+- ggf. Laufzeit des Projektes
+- Projektverantworliche mit gültiger Email-Adresse
+- bei Dissertationen und Masterarbeiten der aktuell Betreuende des Vorhabens
+- Department der Universität
 
 ### § 3.9
     
