@@ -3,6 +3,7 @@
 2. Add content -> Basic page auswählen. 
 3. Im Titelfeld den Titel der Seite eintragen: About us/Willkommen/Projekttitel bzw. Impressum bzw. Datenschutz.
 4. Im Textfeld folgende Informationen eintragen:
+
 *„About us / Home“-Seite*
 WissKI-Eigentümer verpflichten sich eine "about page" über das Projekt zu erstellen, welche folgende Informationen enthalten sollte:
 - Name des Projektes
@@ -31,7 +32,7 @@ Im Feld „URL Alias“ eintragen:
 
 6. Speichern: „Save“
 
- 
+
 **Einrichten der „About us/Homepage“ als Frontpage**
 
 1. Über Menüleiste „Configuration“ aufrufen.
