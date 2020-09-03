@@ -30,6 +30,7 @@ Im Feld „URL Alias“ eintragen:
 - für Datenschutz: /datenschutz.
 
 6. Speichern: „Save“
+
  
 **Einrichten der „About us/Homepage“ als Frontpage**
 
@@ -39,6 +40,7 @@ Im Feld „URL Alias“ eintragen:
 Unter Front Page die entsprechende Ergänzung eintragen, im Bespiel /node/1 oder den jeweilig vergebenen Alias z.B. /home.
 
 3. Save configuration
+
 
 **Einrichten der Links für Impressum / Datenschutz im Footer der „Homepage“**
 
@@ -52,6 +54,7 @@ Im Feld „Link“: /impressum und im Feld „Menu link title“: Impressum eint
 Im Feld „Link“ /datenschutz und im Feld „Menu link title“: Datenschutz eintragen.
 5. Save
  
+
 **Footer-Menü im Bereich der „Homepage“ festlegen**
 
 1. Über Menüleiste Structure auswählen.
@@ -62,5 +65,6 @@ Die Links zum Impressum und Datenschutz werden meist am Ende der Seite angezeigt
 4. Footer auswählen und place block  Configure Block öffnet sich: Titel „Footer“ kann von der Anzeige ausgeschlossen werden (deaktiviere die Checkbox „Display title“). 
 5. Save block nicht vergessen.
 6. Save blocks
+
 
 Mit Bild s[Anleitung_Frontpage_Impressum_Datenschutz.pdf](uploads/4168ed328c499077ccc9f0ce7a59176e/Anleitung_Frontpage_Impressum_Datenschutz.pdf)iehe auch PDF.
