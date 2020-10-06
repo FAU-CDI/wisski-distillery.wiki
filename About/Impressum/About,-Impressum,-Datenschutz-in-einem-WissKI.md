@@ -48,7 +48,7 @@ Unter Front Page die entsprechende Ergänzung eintragen, im Bespiel /node/1 oder
 3. Save configuration
 
 
-##4. Einrichten der Links für Impressum / Datenschutz im Footer der „Homepage“
+## 4. Einrichten der Links für Impressum / Datenschutz im Footer der „Homepage“
 
 1. Über Menüleiste „Structure“ aufrufen.
 2. Menu -> Footer aufrufen. 
@@ -61,7 +61,7 @@ Im Feld „Link“ /datenschutz und im Feld „Menu link title“: Datenschutz e
 5. Save
  
 
-##5. Footer-Menü im Bereich der „Homepage“ festlegen**
+## 5. Footer-Menü im Bereich der „Homepage“ festlegen**
 
 1. Über Menüleiste Structure auswählen.
 2. Block layout aufrufen.
