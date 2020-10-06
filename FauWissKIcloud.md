@@ -11,13 +11,12 @@ Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt 
 Dieser Service ([Nutzungsprinzipien](Prinzipien)) wird organisiert von der *AG Forschungsdaten und Forschungsinformation* ([AGFD](http://agfd.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/).
 
 ## Stand der FAU WissKI Cloud 
-
-Eine vorläufige (alpha) Version der FAU WissKI Cloud läuft im Testbetrieb unter https://wisski.agfd.fau.de. Es laufen erste Test-WissKIs, aber wichtige Funktionalitäten wie GDPR-compliance fehlen noch, uptime kann noch nicht garantiert werden, aber Datenverlust ist schon weitgehend ausgeschlossen. 
+Die **FAU WissKI Cloud** läuft im Testbetrieb unter https://wisski.agfd.fau.de. Es laufen erste WissKIs im Aktivbetrieb und die Migration alter WissKIs ist im vollen Gange. Einige wichtige Funktionalitäten wie GDPR-compliance werden noch nicht zentral unterstützt. 
 
 Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivierung, etc. kommen später. 
 
 ## Zeitplan (vorläufig)
-* FAU WissKI Cloud 1.0 seit dem 1. Oktober 2020 (Issues: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
+* FAU WissKI Cloud 1.0 läuft seit dem 1. Oktober 2020 (Issues: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
 * Migration alter WissKIs auf die FAU WissKI Cloud zum 1. November 2020 ([Planung](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/3))
 
 ## Wie komme ich zu einer WissKI Instanz?
