@@ -1,6 +1,8 @@
 # Die FAU WissKI Cloud
 
-[WissKI](https://Wiss-KI.eu) ist eine virtuelle Forschungsumgebung (VRE) die ein objektzentriertes digitalisierung des kulturellen Erbes unterstützt. 
+## Motivation
+
+[WissKI](https://Wiss-KI.eu) ist eine virtuelle Forschungsumgebung (VRE) die ein objektzentriertes digitalisierung des kulturellen Erbes unterstützt. Sie wird an der Philosophischen Fakultät der FAU stark genutzt. Allerdings ist die Installation und Wartung einer WissKI-Instanz nichttrivial und aufwändig. Daher liegt die Idee nahe, Hosting und Wartung in einem zentralen Dienst zu zentralisieren und so die Forschenden zu entlasten. 
 
 ## Allgemeines
 
