@@ -23,7 +23,7 @@ Wenn Bilder verwendet werden, muss das Copyright geklärt und entsprechend angeg
 ### 1.2 Impressum
 Es kann das zur Verfügung gestellte Template benutzt werden. Es müssen die entsprechenden Informationen ergänzt werden. Den Text mit copy and paste in das Textfeld übertragen.
 
-## 1.3 Datenschutz
+### 1.3 Datenschutz
 Es kann das zur Verfügung gestellte Template benutzt werden. Es müssen ggf. Informationen aktualisiert werden. Den Text mit copy and paste in das Textfeld übertragen.
 
 
