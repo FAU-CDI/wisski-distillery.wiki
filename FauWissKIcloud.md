@@ -15,8 +15,7 @@ Eine vorläufige (alpha) Version der FAU WissKI Cloud läuft im Testbetrieb unte
 Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivierung, etc. kommen später. 
 
 ## Zeitplan (vorläufig)
-* FAU WissKI Cloud Beta zum 1. August 2020. (Stand: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/1), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/1))
-* FAU WissKI Cloud 1.0 zum 1. Oktober 2020 (Planung: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
+* FAU WissKI Cloud 1.0 seit dem 1. Oktober 2020 (Issues: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
 * Migration alter WissKIs auf die FAU WissKI Cloud zum 1. November 2020 ([Planung](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/3))
 
 ## Wie komme ich zu einer WissKI Instanz?
