@@ -21,6 +21,6 @@ Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivieru
 
 ## Wie komme ich zu einer WissKI Instanz?
 
-In der Beta-Phase (bis zum 1. Oktober 2020) können nur Test-Instanzen erstellt werden. Wenn Sie die AGFD davon überzeugen wollen, daß Ihres ein guter Tets ist, (oder anderweitig für uns große Priorität hat, kontaktieren Sie die AGFD WissKI-Gruppe unter <agfd-wisski@lists.fau.de>.
+Kontaktieren Sie die AGFD WissKI-Gruppe unter <agfd-wisski@lists.fau.de>, Sie werden gebeten, ein Formular mit Meta-Daten für die WisKI Instanz auszufüllen, und wir machen ein schlüsselfertiges WissKI für Sie. Wir können auch einen Namen für Sie reservieren. 
 
  
