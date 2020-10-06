@@ -1,10 +1,15 @@
-**Für alle drei Seiten müssen „Content“-Seiten angelegt werden.**
+## Allgemein: 
+Die Betreiber eines WissKI auf der FAU WissKI Cloud verpflichten sich Seiten für 
+About/Impressum/Datenschutz zu erstellen und auf Stand zu halten. Hier ist eine Anleitung
+
+## 1. Seiten Anlegen
+Für alle drei Seiten müssen „Content“-Seiten angelegt werden.
 1. Über die Menüleiste Content auswählen.
 2. Add content -> Basic page auswählen. 
 3. Im Titelfeld den Titel der Seite eintragen: About us/Willkommen/Projekttitel bzw. Impressum bzw. Datenschutz.
 4. Im Textfeld folgende Informationen eintragen:
 
-*„About us / Home“-Seite*
+### 1.1 „About us / Home“-Seite*
 WissKI-Eigentümer verpflichten sich eine "about page" über das Projekt zu erstellen, welche folgende Informationen enthalten sollte:
 - Name des Projektes
 - Kurze Projektbeschreibung
@@ -15,14 +20,14 @@ WissKI-Eigentümer verpflichten sich eine "about page" über das Projekt zu erst
 - Bei Dissertationen und Masterarbeiten der aktuell Betreuende des Vorhabens.
 Wenn Bilder verwendet werden, muss das Copyright geklärt und entsprechend angegeben werden.
 
-*Impressum*
+### 1.2 Impressum
 Es kann das zur Verfügung gestellte Template benutzt werden. Es müssen die entsprechenden Informationen ergänzt werden. Den Text mit copy and paste in das Textfeld übertragen.
 
-*Datenschutz*
+## 1.3 Datenschutz
 Es kann das zur Verfügung gestellte Template benutzt werden. Es müssen ggf. Informationen aktualisiert werden. Den Text mit copy and paste in das Textfeld übertragen.
 
 
-5. Einrichten des URL Aliases
+## 2. Einrichten des URL Aliases
  
 URL Alias aufrufen
 Im Feld „URL Alias“ eintragen:
@@ -30,10 +35,10 @@ Im Feld „URL Alias“ eintragen:
 - für Impressum: /impressum
 - für Datenschutz: /datenschutz.
 
-6. Speichern: „Save“
+Speichern: „Save“
 
 
-**Einrichten der „About us/Homepage“ als Frontpage**
+## 3. Einrichten der „About us/Homepage“ als Frontpage
 
 1. Über Menüleiste „Configuration“ aufrufen.
 2. System  Basic site settings.
@@ -43,7 +48,7 @@ Unter Front Page die entsprechende Ergänzung eintragen, im Bespiel /node/1 oder
 3. Save configuration
 
 
-**Einrichten der Links für Impressum / Datenschutz im Footer der „Homepage“**
+##4. Einrichten der Links für Impressum / Datenschutz im Footer der „Homepage“
 
 1. Über Menüleiste „Structure“ aufrufen.
 2. Menu -> Footer aufrufen. 
@@ -56,7 +61,7 @@ Im Feld „Link“ /datenschutz und im Feld „Menu link title“: Datenschutz e
 5. Save
  
 
-**Footer-Menü im Bereich der „Homepage“ festlegen**
+##5. Footer-Menü im Bereich der „Homepage“ festlegen**
 
 1. Über Menüleiste Structure auswählen.
 2. Block layout aufrufen.
