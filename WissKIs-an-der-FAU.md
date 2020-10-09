@@ -1,1 +1,1 @@
-Liste mit WissKIs an der FAU bzw. von WissKIs, Stand 27.08.2020.[FAU_WissKI_Liste_27082020.xlsx](uploads/9aee4103c18ff7b8bdab4fb7ab26df00/FAU_WissKI_Liste_27082020.xlsx)
+Liste mit WissKIs an der FAU bzw. von WissKIs, Stand 27.08.2020.[FAU_WissKI_Liste_27082020.xlsx](uploads/9aee4103c18ff7b8bdab4fb7ab26df00/FAU_WissKI_Liste_27082020.xlsx). Einige sind schon in Issues überführt worden. 
