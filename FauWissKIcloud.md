@@ -23,4 +23,11 @@ Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivieru
 
 Kontaktieren Sie die AGFD WissKI-Gruppe unter <agfd-wisski@lists.fau.de>, Sie werden gebeten, ein Formular mit Meta-Daten für die WisKI Instanz auszufüllen, und wir machen ein schlüsselfertiges WissKI für Sie. Wir können auch einen Namen für Sie reservieren. 
 
- 
+## Liste der FAU WissKIs
+
+Die FAUWissKICloud hosted die folgenden öffentlichen WissKI Instanzen (die meisten sind noch vorläufig)
+* [Behaim](https://behaim.wisski.agfd.fau.de)
+* [EDEN](https://eden.wisski.agfd.fau.de)
+* [Mappae](https://mappae.wisski.agfd.fau.de)
+* [Sternkarten](https://sternkarten.wisski.agfd.fau.de)
+* [Kirmes](https://kirmes.wisski.agfd.fau.de) (an educational instance for the [IWGS-II](https://kwarc.info/courses/iwgs2/) course) 
