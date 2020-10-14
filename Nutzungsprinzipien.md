@@ -9,7 +9,7 @@ In den Services der AGFD unterscheiden wir zwischen der
 ## 1. Allgemeine Bedingungen für die FAUWissKICloud Instanzen
 
 * Die WissKI-Instanzen sind in der **Grundversorgung** in ihrer Speicherkapazität begrenzt und werden werden nur auf begrenzte Laufzeit vergeben (Auf Antrag sind Verlängerungen möglich). 
-* Die WissKI-Instanzen werden grundsätzlich zentral aktualisiert, um Sicherheitsproblemen vorzubeugen. 
+* Die WissKI-Instanzen werden grundsätzlich zentral aktualisiert, um Sicherheitsproblemen vorzubeugen (sonst wird der Server angreifbar und aller Erfahrung nach angegriffen). Bei diesen Updates können WissKI-Funktionalitäten beschädigt werden. Die AGFD wird versuchen, das zu verhindern, kann aber nicht alle WissKI Instanzen testen. Daher werden die  WissKI-Eigentümer automatisch von Updates informiert; diese sind dann selbst dafür verantwortlich Fehler anzuzeigen und an der Fehlerbehebung mitzuarbeiten. 
 * WissKI / Drupal Module werden nicht automatisch aktualisiert, da Updates inhaltliche Änderungen erfordern können. 
 * Die Daten der Instanzen unterliegen dem FAU Backup, auf Antrag kann die WissKI-Instanz aus den Backup-Daten wiederhergestellt werden. 
 * Die Nachnutzung dier WissKI-Instanzen nach Beendigung der Laufzeit (z.B. Archivierung, öffentlicher Zugang) werden bereits bei Einrichtung in einem Daten-Testament geregelt. Insbesondere sollte eine Laufzeit bestimmt werden, nachdem die jeweilige WissKI Instanz automatisch archiviert wird. 
