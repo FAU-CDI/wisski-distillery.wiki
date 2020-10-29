@@ -11,6 +11,7 @@ Projektverantwortliche (Name / Department / Institut / Email) (required)
 ProjektmitarbeiterInnen (Name / Funktion / Email)
 
 Art des Projektes (required)
+
 Checkbox: 
 - Forschungsprojekt (Drittmittel)
 - Dissertation
@@ -24,6 +25,7 @@ Projektlaufzeit (required)
 Betreuende der Abschlussarbeiten (Name / Department / Institut / Email)
 
 Was soll mit Ihrer WissKI-Instanz nach Projektende passieren? (reqired)
+
 Checkbox:
 - Archvierung passiv (nur lesbar, nicht mehr editierbar)
 - Archivierung aktiv (edtieren weiter möglich)
