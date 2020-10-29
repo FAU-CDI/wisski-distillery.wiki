@@ -23,7 +23,15 @@ Projektlaufzeit (required)
 
 Betreuende der Abschlussarbeiten (Name / Department / Institut / Email)
 
-Nutzungsbedingungen zur Kenntnis genommen (required)
+Was soll mit Ihrer WissKI-Instanz nach Projektende passieren? (reqired)
+Checkbox:
+- Archvierung passiv (nur lesbar, nicht mehr editierbar)
+- Archivierung aktiv (edtieren weiter möglich)
+- Veröffentlichung passiv (nur lesbar, nicht editierbar)
+- Veröffentlichung aktiv (weiterhin editierbar)
+- Other:
+
+Nutzungsbedingungen zur Kenntnis genommen (mit Link zu Nutzungsbedingungen) (required)
 
 Multiple Choice (ja/nein)
 
