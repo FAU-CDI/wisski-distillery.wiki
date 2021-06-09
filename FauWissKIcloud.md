@@ -17,7 +17,7 @@ Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivieru
 
 ## Zeitplan (vorläufig)
 * FAU WissKI Cloud 1.0 läuft seit dem 1. Oktober 2020 (Issues: [Distillery](https://gitlab.cs.fau.de/AGFD/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
-* Migration alter WissKIs auf die FAU WissKI Cloud zum 1. November 2020 ([Planung](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/3))
+* Migration alter WissKIs auf die FAU WissKI Cloud zum 31. Dezember 2021 ([Planung](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/3))
 
 ## Wie komme ich zu einer WissKI Instanz?
 
@@ -30,4 +30,4 @@ Die FAUWissKICloud hosted die folgenden öffentlichen WissKI Instanzen (die meis
 * [EDEN](https://eden.wisski.agfd.fau.de)
 * [Mappae](https://mappae.wisski.agfd.fau.de)
 * [Sternkarten](https://sternkarten.wisski.agfd.fau.de)
-* [Kirmes](https://kirmes.wisski.agfd.fau.de) (an educational instance for the [IWGS-II](https://kwarc.info/courses/iwgs2/) course) 
+* [Kirmes](https://kirmes.wisski.agfd.fau.de) (an educational instance for the [IWGS-II](https://kwarc.info/courses/iwgs2/) course)
