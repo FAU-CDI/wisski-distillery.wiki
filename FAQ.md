@@ -1,6 +1,6 @@
 Hier finden Sie Fragen/Antworten zur FAUWissKICloud.
 
-#### Q1: Wie kann die Arbeit mit einer WissKI-Instanz (Roma) für die Abgabe der Arbeit dokumentiert werden?
+#### Q1: Wie kann die Arbeit mit einer WissKI-Instanz für die Abgabe der Arbeit dokumentiert werden?
 
 Muss noch geklärt werden; siehe https://gitlab.cs.fau.de/AGFD/wisski/-/issues/69
 
