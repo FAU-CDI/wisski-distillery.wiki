@@ -11,7 +11,7 @@ Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt 
 Dieser Service ([Nutzungsprinzipien](Nutzungsprinzipien)) wird organisiert von der *Competence Unit Research Data and Information* ([CDI](http://cdi.fau.de)) und basiert auf dem [WissKI Distillery System](https://gitlab.cs.fau.de/AGFD/wisski-distillery/) (automatisierung von Hosting und Wartung). 
 
 ## FAQ (Fragen/Antworten)
-Für alle anderen Fragen bieten wir eine [FAQ](FAQ) an. Ausserdem gibt der [Issue-Tracker des CDI WissKI-Labs](https://gitlab.cs.fau.de/AGFD/wisski) Aufschluss über die geplanten Arbeiten.  
+Für alle anderen Fragen bieten wir eine [FAQ](FAQ) an. Ausserdem gibt der [Issue-Tracker des CDI WissKI-Labs](https://gitlab.cs.fau.de/AGFD/wisski/issues) Aufschluss über die geplanten Arbeiten.  
 
 ## Stand der FAU WissKI Cloud 
 Die **FAU WissKI Cloud** läuft im Testbetrieb unter https://wisski.agfd.fau.de. Es laufen erste WissKIs im Aktivbetrieb und die Migration alter WissKIs ist im vollen Gange. Einige wichtige Funktionalitäten wie GDPR-compliance werden noch nicht zentral unterstützt. 
