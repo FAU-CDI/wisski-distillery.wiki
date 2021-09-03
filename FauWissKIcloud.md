@@ -11,7 +11,7 @@ Die [Friedrich Alexander Universität Erlangen-Nürnberg](http://FAU.de) stellt 
 Dieser Service ([Nutzungsprinzipien](Nutzungsprinzipien)) wird organisiert von der *Competence Unit Research Data and Information* ([CDI](http://cdi.fau.de)) und basiert auf dem [WissKI Distillery System](https://github.com/FAU-CDI/wisski-distillery/) (automatisierung von Hosting und Wartung). 
 
 ## FAQ (Fragen/Antworten)
-Für alle anderen Fragen bieten wir eine [FAQ](FAQ) an. Ausserdem gibt der [Issue-Tracker des CDI WissKI-Labs](https://github.com/FAU-CDI/wisski/issues) Aufschluss über die geplanten Arbeiten.  
+Für alle anderen Fragen bieten wir eine [FAQ](FAQ) an. Ausserdem gibt der [Issue-Tracker des CDI WissKI-Labs](https://gitlab.cs.fau.de/AGFD/wisski/issues) Aufschluss über die geplanten Arbeiten.  
 
 ## Stand der FAU WissKI Cloud 
 Die **FAU WissKI Cloud** läuft im Testbetrieb unter https://wisski.agfd.fau.de. Es laufen erste WissKIs im Aktivbetrieb und die Migration alter WissKIs ist im vollen Gange. Einige wichtige Funktionalitäten wie GDPR-compliance werden noch nicht zentral unterstützt. 
@@ -19,8 +19,8 @@ Die **FAU WissKI Cloud** läuft im Testbetrieb unter https://wisski.agfd.fau.de.
 Wir entwickeln im Moment Prozesse zum Anlegen neuer WissKI Instanzen. Archivierung, ein WissKI Informationssystem, Integration mit [CRIS](https://cris.fau.de), etc. kommen später. 
 
 ## Zeitplan (vorläufig)
-* FAU WissKI Cloud 1.0 läuft seit dem 1. Oktober 2020 (Issues: [Distillery](https://github.com/FAU-CDI/wisski-distillery/-/milestones/2), [Cloud](https://github.com/FAU-CDI/wisski/-/milestones/2))
-* Migration alter WissKIs auf die FAU WissKI Cloud zum 31. Dezember 2021 ([Planung](https://github.com/FAU-CDI/wisski/-/milestones/3))
+* FAU WissKI Cloud 1.0 läuft seit dem 1. Oktober 2020 (Issues: [Distillery](https://github.com/FAU-CDI/wisski-distillery/-/milestones/2), [Cloud](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/2))
+* Migration alter WissKIs auf die FAU WissKI Cloud zum 31. Dezember 2021 ([Planung](https://gitlab.cs.fau.de/AGFD/wisski/-/milestones/3))
 * Ab 1. 9. 2021 bietet die CDI wieder WissKI-Beratung (Modellierung, Erweiterungen, ...) an. 
 
 ## Wie komme ich zu einer WissKI Instanz?
