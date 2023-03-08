@@ -1,0 +1,24 @@
+- [ ] allow internal applications to authenticate via OAuth
+- [ ] allow authentication against external OAuth
+- [ ] allow different instance presets
+  - [ ] allow different php (base image) versions
+  - [ ] allow installation of different module sets
+  - [ ] preload specific pathbuilders
+  - [ ] preload specific datasets
+  - [ ] allow creation of "presets"
+  - [ ] add some streamlined process for selecting "presets"
+- [ ] add user/admin-facing documentation
+- [ ] add a self testing framework
+- [ ] switch away from GraphDB
+- [ ] allow using postgres instead of mariadb
+- [ ] try to integrate docker compose api
+- [ ] add proper Solr support
+- [ ] provide resource usage overview
+- [ ] allow per-WissKI admins to see admin interface
+- [ ] allow admins to access GraphDB and portainer
+- [ ] properly run authentication on internal server
+- [ ] allow external SQL servers
+- [ ] allow seperate https cert
+- [ ] be smarter in when extra logs are shown
+- [ ] be smarter in which containers are restarted and which ones are not
+- [ ] investigate https://github.com/Callidon/sparql-engine#examples
