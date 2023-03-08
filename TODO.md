@@ -19,6 +19,8 @@
 - [ ] properly run authentication on internal server
 - [ ] allow external SQL servers
 - [ ] allow seperate https cert
+- [ ] add portainer (via OAuth Login) 
 - [ ] be smarter in when extra logs are shown
 - [ ] be smarter in which containers are restarted and which ones are not
 - [ ] investigate https://github.com/Callidon/sparql-engine#examples
+- [ ] provide an internal network
