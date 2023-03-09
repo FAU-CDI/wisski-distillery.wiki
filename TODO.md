@@ -11,7 +11,6 @@
 - [ ] add a self testing framework
 - [ ] switch away from GraphDB
 - [ ] allow using postgres instead of mariadb
-- [ ] try to integrate docker compose api
 - [ ] add proper Solr support
 - [ ] provide resource usage overview
 - [ ] allow per-WissKI admins to see admin interface
@@ -19,7 +18,7 @@
 - [ ] properly run authentication on internal server
 - [ ] allow external SQL servers
 - [ ] allow seperate https cert
-- [ ] add portainer (via OAuth Login) 
+- [ ] add portainer (via specific login)
 - [ ] be smarter in when extra logs are shown
 - [ ] be smarter in which containers are restarted and which ones are not
 - [ ] investigate https://github.com/Callidon/sparql-engine#examples
